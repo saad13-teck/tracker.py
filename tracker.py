@@ -1,3 +1,5 @@
+inquiries =[]  
+
 while True: 
     print ("=== Inquiry tracker ===")
     print ("1) Add Inquiry ")
@@ -9,7 +11,19 @@ while True:
     choice= input("Choose an option: ") 
     print ("You chose", choice)
     if choice == "1":
-        print("Add Inquiry - coming soon")
+        name = input("Customer name: ")
+        destination = input("Destination: ")
+        phone = input("Phone: ")
+        budget = input("Budget: ")
+        inquiry ={
+            "name": name,
+            "destination": destination,
+            "phone": phone,
+            "budget": budget,
+            "status": "new"
+        }
+        inquiries.append(inquiry)
+        print("Saved! Total inquiries", len(inquiries))  
     elif choice == "2":
         print("View All - coming soon")
     elif choice == "3":
@@ -21,8 +35,8 @@ while True:
         break
     else:
         print("Invalid choice, try again")
-        
-           
+
+
 
 
 
