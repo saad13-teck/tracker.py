@@ -25,7 +25,11 @@ while True:
         inquiries.append(inquiry)
         print("Saved! Total inquiries", len(inquiries))  
     elif choice == "2":
-        print("View All - coming soon")
+        if len(inquiries) == 0:
+            print("No inquiries yet.")
+        else:
+            for item in inquiries: 
+                print(item['name'], "|", item['destination'], "|", item["phone"], "|", item["budget"], "|", item["status"])  
     elif choice == "3":
         print("Search - coming soon")
     elif choice == "4":
